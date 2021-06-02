@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/zer0Kerbal/SimpleConstruction/master/Graphics/SimpleConstructionFlag.png)  
